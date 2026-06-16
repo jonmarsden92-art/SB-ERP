@@ -1,0 +1,6 @@
+{
+  "name": "Small Business ERP",
+  "description": "An integrated ERP solution for businesses with under 150 staff and £50m turnover, featuring inventory tracking, line-item invoicing, and real-time financial statements (Profit & Loss, Balance Sheet, and Cash Flow).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
